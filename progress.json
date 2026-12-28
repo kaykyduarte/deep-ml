@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-28T21:02:30.746Z",
+  "items": {
+    "lab:18": {
+      "kind": "lab",
+      "id": "18",
+      "title": "Train a Linear Regression Model",
+      "difficulty": "easy",
+      "category": "Regression",
+      "url": "https://www.deep-ml.com/labs/18",
+      "path": "labs/0018-train-a-linear-regression-model",
+      "first_solved_at": "2026-12-28T21:02:44.839Z",
+      "last_pushed_at": "2026-12-28T21:02:44.839Z",
+      "language": "python",
+      "lines": 35
+    }
+  }
+}
