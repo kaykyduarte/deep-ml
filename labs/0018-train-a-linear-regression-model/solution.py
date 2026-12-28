@@ -19,7 +19,7 @@ def train(X, y, W, b):
     # You can use ANY approach: gradient descent, normal equation,
     # momentum, adaptive learning rates, mini-batching, etc.
     alpha = 0.01
-    epochs = 1000
+    epochs = 5000
     N = X.shape[0]
     
     for i in range(epochs):
